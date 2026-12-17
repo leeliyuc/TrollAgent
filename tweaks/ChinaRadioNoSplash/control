@@ -1,9 +1,0 @@
-Package: com.leeliyuc.chinaradionosplash
-Name: ChinaRadioNoSplash
-Version: 1.0.0
-Architecture: iphoneos-arm64
-Description: 去除云听 App 开屏广告
-Maintainer: leeliyuc
-Author: leeliyuc
-Section: Tweaks
-Depends: mobilesubstrate
