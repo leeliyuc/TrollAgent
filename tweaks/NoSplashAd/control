@@ -1,0 +1,9 @@
+Package: cn.10086.mobileclouds.nosplashad
+Name: NoSplashAd
+Version: 1.0.0
+Architecture: iphoneos-arm64
+Description: 去掉中国移动云盘开屏广告(自研 GMPSplashView 流程)
+Maintainer: local
+Author: local
+Section: Tweaks
+Depends: mobilesubstrate
