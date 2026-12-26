@@ -1,0 +1,9 @@
+Package: com.xhey.xcameranoads
+Name: XCameraNoAds
+Version: 1.0.0
+Architecture: iphoneos-arm64
+Description: 屏蔽今日水印相机开屏/插屏/横幅/信息流/激励视频广告 (KSAdSDK/SmartdigimktSDK/GDTMobSDK)
+Maintainer: local
+Author: local
+Section: Tweaks
+Depends: mobilesubstrate
